@@ -9,3 +9,4 @@ body {
 a { color: inherit; text-underline-offset: 3px; }
 .container { max-width: 720px; margin: 0 auto; padding: 1.5rem; }
 @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; } }
+/* rev 13 (2026-12-18): extend output (check=102ms, ref=a1d1) */
